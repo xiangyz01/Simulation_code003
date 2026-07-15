@@ -1,0 +1,16 @@
+*.asv
+*.autosave
+*.m~
+.DS_Store
+Thumbs.db
+slprj/
+codegen/
+*.mex*
+*.p
+
+# Generated in src; move reviewed release outputs to results/
+src/comparison_metrics.csv
+src/comparison_timeseries.csv
+src/comparison_results.mat
+src/Fig*.png
+src/Fig*.pdf

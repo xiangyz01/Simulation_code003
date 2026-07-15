@@ -1,0 +1,22 @@
+{
+  "generated_on": "2026-07-14",
+  "exact_code_copy": "src/four_method_comparison.m",
+  "clean_code_copy": "src/four_method_comparison_clean.m",
+  "files": [
+    ".gitignore",
+    "CITATION.cff",
+    "LICENSE_SELECTION.md",
+    "README.md",
+    "docs/CLEANUP_DIFF.md",
+    "docs/CODE_TO_PAPER_MAPPING.md",
+    "docs/COMPARISON_METHODS.md",
+    "docs/METRICS_AND_FAIRNESS.md",
+    "docs/PAPER_BASELINE_DESCRIPTION.tex",
+    "docs/PARAMETERS.md",
+    "docs/RELEASE_CHECKLIST.md",
+    "references.bib",
+    "results/README.md",
+    "src/four_method_comparison.m",
+    "src/four_method_comparison_clean.m"
+  ]
+}

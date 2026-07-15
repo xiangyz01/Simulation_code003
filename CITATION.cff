@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the versioned repository release and the associated paper."
+title: "Baseline Implementations for Safe Formation Control of Networked Wheeled Robots"
+type: software
+authors:
+  - family-names: "REPLACE_WITH_FAMILY_NAME"
+    given-names: "REPLACE_WITH_GIVEN_NAME"
+version: "1.0.0"
+date-released: "2026-07-14"
+repository-code: "https://github.com/REPLACE-WITH-USERNAME/REPLACE-WITH-REPOSITORY"
+license: "REPLACE_WITH_LICENSE"
+keywords:
+  - wheeled robots
+  - formation control
+  - reinforcement learning
+  - predictive control
+  - barrier function
+  - obstacle avoidance
